@@ -1,27 +1,12 @@
 import React from 'react';
 
-const FilterCafes = ({ selectedSubway, onSubwayChange }) => {
+const FilterCafes = ({selectedSubway, onSubwayChange}) => {
     const subwayOptions = [
-        {
-            name: "Арбатская",
-            code: "Arbat",
-        },
-        {
-            name: "Александровский сад",
-            code: "Alexanders Garden",
-        },
-        {
-            name: "Московская",
-            code: "Moscow",
-        },
-        {
-            name: "Парк Культуры",
-            code: "Culture",
-        },
-        {
-            name: "Театральная",
-            code: "Theater",
-        },
+        { name: "Арбатская", code: "Arbat" },
+        { name: "Александровский сад", code: "Alexanders Garden" },
+        { name: "Московская", code: "Moscow" },
+        { name: "Парк Культуры", code: "Culture" },
+        { name: "Театральная", code: "Theatr" },
     ];
 
     return(
@@ -42,5 +27,4 @@ const FilterCafes = ({ selectedSubway, onSubwayChange }) => {
         </div>
     );
 };
-
 export default FilterCafes;
